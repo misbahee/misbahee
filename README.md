@@ -60,9 +60,10 @@ class Misbah:
         }
         self.top_skills = ["ML Architecture", "Systems Engineering",
                            "Statistics", "Resource Allocation"]
-        self.projects   = ["healthcare-readmission-intelligence",
+        self.projects   = ["framefind",
                            "telco-customer-intelligence",
-                           "credit-risk-pipeline", "BroWorld"]
+                           "healthcare-readmission-intelligence",
+                           "credit-risk-pipeline"]
         self.workflow   = "Math → Data → Pipeline → Model → Scale 🚀"
         self.mindset    = "Production-first. Always curious, always optimizing."
 
@@ -109,60 +110,60 @@ me.say_hi()
 <tr>
 <td width="50%" valign="top">
 
-### 🏥 Healthcare Readmission Intelligence
-**Predicting hospital readmissions with ML**
+### 📸 FrameFind
+**Privacy-first event photo discovery with facial embeddings**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" /> <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" /> <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" />
 
-- 🔍 End-to-end pipeline: EDA → feature engineering → model
-- 📈 [ADD: your best metric, e.g., "0.87 AUC on test set"]
-- 🎯 [ADD: one-line business impact]
+- 🧠 **Ephemeral Selfie Search** — 512-d InsightFace (`buffalo_l`) + `pgvector` cosine similarity, RAM-only query
+- ⚡ **Direct-to-S3 Uploads** — Presigned URLs with concurrent queue, retry, and async Celery + Valkey indexing
+- 🔐 **Event Workspaces** — Clerk auth, Organizer/Participant roles, and QR invite links
 
-🔗 [View Repo](https://github.com/misbahee/healthcare-readmission-intelligence)
+🔗 [View Repo](https://github.com/misbahee/framefind)
 
 </td>
 <td width="50%" valign="top">
 
 ### 📡 Telco Customer Intelligence
-**Churn prediction & customer analytics**
+**Dual-model CLV regression & churn prediction studio**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 
-- 📊 Customer segmentation & churn drivers
-- 🤖 [ADD: model used + headline result]
-- 💡 [ADD: key insight discovered]
+- 🤖 **Dual Models** — Logistic Regression (**0.8392 AUC**, **79.7% recall**) + Linear Regression (**R² = 0.9032**)
+- 💡 **Actionable Insights** — Threshold tuning (`0.40`) & CLV-weighted retention tiers (Low / Medium / High)
+- 🌐 **Zero-Backend Studio** — Client-side TypeScript inference exported directly from `joblib` pipelines
 
-🔗 [View Repo](https://github.com/misbahee/telco-customer-intelligence)
+🔗 [Live Demo](https://churn.centagon.in) · [View Repo](https://github.com/misbahee/telco-customer-intelligence)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 💳 Credit Risk Pipeline
-**ML pipeline for credit default risk**
+### 🏥 Healthcare Readmission Intelligence
+**30-day diabetic hospital readmission risk prediction**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/XGBoost-EC4E3D?style=flat-square&logo=xgboost&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
 
-- ⚙️ Reproducible pipeline with clean preprocessing
-- 📉 [ADD: metric / approach highlight]
-- 🧪 [ADD: what makes it production-minded]
+- 📈 **Ensemble Benchmarks** — **0.6622 ROC-AUC** (Gradient Boosting) & **58.4% recall** on 20,124 test encounters
+- 🎯 **Clinical Screening** — Flags high-risk discharges early against an 11.6% base rate for follow-up care
+- 🌐 **Interactive Showcase** — Zero-backend React + TypeScript simulator & inline notebook explorer
 
-🔗 [View Repo](https://github.com/misbahee/credit-risk-pipeline)
+🔗 [Live Demo](https://readmission.centagon.in) · [View Repo](https://github.com/misbahee/healthcare-readmission-intelligence)
 
 </td>
 <td width="50%" valign="top">
 
-### 🌍 BroWorld
-**[ADD: one-line description of BroWorld]**
+### 💳 Credit Risk Pipeline
+**Production-minded data engineering for loan default**
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
 
-- ✨ [ADD: feature 1]
-- 🎨 [ADD: feature 2]
-- 🚀 [ADD: feature 3]
+- 📉 **Leakage & Scale Fixes** — Eliminates `99,999,999` placeholders & corrects `10×` Credit Score errors (`>850`)
+- 🧪 **Signal-Aware Imputation** — Tests missingness vs. default rate and preserves binary indicator flags
+- ⚙️ **Domain Feature Engineering** — Clean, reproducible preprocessing built for downstream modeling
 
-🔗 [View Repo](https://github.com/misbahee/BroWorld)
+🔗 [View Repo](https://github.com/misbahee/credit-risk-pipeline)
 
 </td>
 </tr>
@@ -266,7 +267,7 @@ MLOps / Serving     ▰▰▰▰▰▰▱▱▱▱   Building up
 
 <br/>
 
-<a href="mailto:[YOUR-EMAIL]">
+<a href="mailto:iammisbahtv@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/misbahtv">
