@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Misbah — LLM Fine-Tuning, Agentic Workflows and ML Systems" />
+<img src="https://raw.githubusercontent.com/misbahee/misbahee/main/assets/banner.svg" width="100%" alt="Misbah — LLM Fine-Tuning, Agentic Workflows and ML Systems" />
 
 <a href="https://github.com/misbahee">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=780&lines=Agentic+Workflows+%C2%B7+LangGraph+%C2%B7+LangChain+%C2%B7+LangSmith;LLM+Fine-Tuning+%26+Production+AI+Systems;Distributed+Async+Infra+%E2%80%94+Redis+%C2%B7+Celery+%C2%B7+FastAPI;Mathematical+Foundations%2C+Production-First+Execution" alt="Typing SVG" />
@@ -226,7 +226,7 @@ ML & Math Systems   [#########.]   PyTorch / Sklearn
 ## Contribution City — 3D View
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D contribution graph" />
+<img src="https://raw.githubusercontent.com/misbahee/misbahee/main/profile-3d-contrib/profile-night-rainbow.svg" width="95%" alt="3D contribution graph" />
 </div>
 
 ## Contribution Snake
