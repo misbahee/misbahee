@@ -215,10 +215,6 @@ ML & Math Systems   [#########.]   PyTorch / Sklearn
 
 <img src="https://streak-stats.demolab.com?user=misbahee&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=7b2cbf&currStreakLabel=00d4ff" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=misbahee&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00d4ff&line=7b2cbf&point=00d4ff&area=true" width="95%" />
-
 </div>
 
 ---
