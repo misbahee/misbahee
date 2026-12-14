@@ -57,7 +57,7 @@ class Misbah:
             "framefind",
             "telco-customer-intelligence",
             "healthcare-readmission-intelligence",
-            "credit-risk-pipeline",
+            "clustervision",
         ]
         self.workflow   = "Design -> Trace -> Fine-Tune -> Orchestrate -> Scale"
 
@@ -114,7 +114,7 @@ class Misbah:
 - **Direct-to-S3 Uploads** — Presigned URLs with concurrent queue, retry, and async Celery + Valkey/Redis indexing
 - **Event Workspaces** — Clerk auth, Organizer/Participant roles, and QR invite links
 
-[View Repo](https://github.com/misbahee/framefind)
+[Live Demo](https://framefind.centagon.in) · [View Repo](https://github.com/misbahee/framefind)
 
 </td>
 <td width="50%" valign="top">
@@ -149,16 +149,16 @@ class Misbah:
 </td>
 <td width="50%" valign="top">
 
-### Credit Risk Pipeline
-**Production-minded data engineering for loan default**
+### ClusterVision
+**Customer segmentation across 5,878 online-retail buyers**
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
 
-- **Leakage & Scale Fixes** — Eliminates `99,999,999` placeholders & corrects `10×` Credit Score errors (`>850`)
-- **Signal-Aware Imputation** — Tests missingness vs. default rate and preserves binary indicator flags
-- **Domain Feature Engineering** — Clean, reproducible preprocessing built for downstream modeling
+- **3-Model Benchmark** — K-Means (`k=5`, **0.3664 silhouette**), Ward Hierarchical, and DBSCAN (**330 noise accounts = 36.7% revenue**)
+- **Actionable Segments** — **13.6% Champions** generate **67.1% of revenue**; log-transformed RFM outperforms raw clustering
+- **Interactive Showcase** — Zero-backend Segment Explorer, inline notebooks `01`–`07`, and client-side RFM calculator
 
-[View Repo](https://github.com/misbahee/credit-risk-pipeline)
+[Live Demo](https://clustervision.centagon.in) · [View Repo](https://github.com/misbahee/clustervision)
 
 </td>
 </tr>
