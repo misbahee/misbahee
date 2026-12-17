@@ -128,7 +128,7 @@ class Misbah:
 - **Actionable Insights** — Threshold tuning (`0.40`) & CLV-weighted retention tiers (Low / Medium / High)
 - **Zero-Backend Studio** — Client-side TypeScript inference exported directly from `joblib` pipelines
 
-[Live Demo](https://churn.centagon.in) · [View Repo](https://github.com/misbahee/telco-customer-intelligence)
+[Live Demo](https://churn.themisbah.xyz) · [View Repo](https://github.com/misbahee/telco-customer-intelligence)
 
 </td>
 </tr>
@@ -144,7 +144,7 @@ class Misbah:
 - **Clinical Screening** — Flags high-risk discharges early against an 11.6% base rate for follow-up care
 - **Interactive Showcase** — Zero-backend React + TypeScript simulator & inline notebook explorer
 
-[Live Demo](https://readmission.centagon.in) · [View Repo](https://github.com/misbahee/healthcare-readmission-intelligence)
+[Live Demo](https://readmission.themisbah.xyz) · [View Repo](https://github.com/misbahee/healthcare-readmission-intelligence)
 
 </td>
 <td width="50%" valign="top">
