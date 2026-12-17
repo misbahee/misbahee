@@ -158,7 +158,7 @@ class Misbah:
 - **Actionable Segments** — **13.6% Champions** generate **67.1% of revenue**; log-transformed RFM outperforms raw clustering
 - **Interactive Showcase** — Zero-backend Segment Explorer, inline notebooks `01`–`07`, and client-side RFM calculator
 
-[Live Demo](https://clustervision.centagon.in) · [View Repo](https://github.com/misbahee/clustervision)
+[Live Demo](https://clustervision.themisbah.xyz) · [View Repo](https://github.com/misbahee/clustervision)
 
 </td>
 </tr>
