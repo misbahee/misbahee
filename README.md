@@ -114,7 +114,7 @@ class Misbah:
 - **Direct-to-S3 Uploads** — Presigned URLs with concurrent queue, retry, and async Celery + Valkey/Redis indexing
 - **Event Workspaces** — Clerk auth, Organizer/Participant roles, and QR invite links
 
-[Live Demo](https://framefind.centagon.in) · [View Repo](https://github.com/misbahee/framefind)
+[Live Demo](https://framefind.themisbah.xyz) · [View Repo](https://github.com/misbahee/framefind)
 
 </td>
 <td width="50%" valign="top">
